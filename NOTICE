@@ -1,0 +1,16 @@
+Rubik's Cube solver, a two-phase solver in the spirit of Herbert Kociemba's
+algorithm (see NOTICE for the lineage), implemented from scratch in one
+TypeScript file.
+
+Two-phase 1.0.0, make.fun's own reference program (MIT, its LICENSE beside
+its code in the competition kit), is derived from:
+
+cubejs 1.3.2 (https://github.com/ldez/cubejs)
+  licence    MIT
+  copyright  Copyright (c) 2013-2017 Petri Lehtinen; Copyright (c) 2018 Ludovic Fernandez
+  used       the cubie model and face turns, and the two-phase coordinates,
+             move and pruning tables and search, as published knowledge
+
+This entry re-implements that published algorithm in its own code and
+structure: its own cubie model, its own coordinate encoding (colex +
+Lehmer), its own table builder and its own depth-first two-phase search.
